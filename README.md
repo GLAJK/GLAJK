@@ -1,4 +1,4 @@
-# Mohamed Allam
+# Hi, I'm Mohamed Allam
 
 Linux and Windows power user with a Python data background, currently learning **machine learning**.
 
@@ -26,23 +26,39 @@ I build minimal, CLI-first Linux setups and document them so they can be reprodu
 **Python**
 - Python, NumPy, and pandas for data work
 
+**Git**
+- Daily use of Git and GitHub across personal projects, with strong command-line knowledge
+
 ## Currently learning
 
 - Machine learning
 
 ## Tech stack
 
+**Languages and data**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+**Operating systems**
+
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
-![KDE](https://img.shields.io/badge/KDE-1D99F3?style=flat&logo=kde&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows11&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-0078D6?style=flat)
+
+**Command line**
+
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![CMD](https://img.shields.io/badge/CMD-4D4D4D?style=flat)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=windowsterminal&logoColor=white)
+
+**Version control**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ## Contact
 
