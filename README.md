@@ -21,6 +21,7 @@ I build minimal, CLI-first Linux setups and document them so they can be reprodu
 
 **Windows**
 - Many years of experience with Windows, from XP to 11, including extensive tweaking and customization
+- Command line: fluent in Command Prompt (CMD), with working knowledge of PowerShell
 
 **Python**
 - Python, NumPy, and pandas for data work
@@ -40,6 +41,7 @@ I build minimal, CLI-first Linux setups and document them so they can be reprodu
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
 ![KDE](https://img.shields.io/badge/KDE-1D99F3?style=flat&logo=kde&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows11&logoColor=white)
+![CMD](https://img.shields.io/badge/CMD-4D4D4D?style=flat)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=windowsterminal&logoColor=white)
 
 ## Contact
