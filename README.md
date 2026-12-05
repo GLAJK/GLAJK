@@ -17,7 +17,7 @@ I build minimal, CLI-first Linux setups and document them so they can be reprodu
 ## Experience
 
 **Linux**
-- Install and configure Debian, Fedora, and Arch Linux from a minimal CLI-only install
+- Install and configure Arch Linux, Debian, and Fedora from a minimal CLI-only install
 
 **Windows**
 - Many years of experience with Windows, from XP to 11, including extensive tweaking and customization
